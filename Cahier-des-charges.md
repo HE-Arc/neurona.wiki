@@ -12,9 +12,8 @@ L'application est disponible en français et en anglais.
 ## Objectifs primaires
 
 * Gestion utilisateurs
-  * Inscription
-  * Connexion (username/password) 
-  * Modification profil (e-mail, username, password, profile pic, bio) 
+  * **Connexion et inscription avec passkeys** 
+  * Modification profil (e-mail, username, profile pic, bio) 
 
 * Gestion des espaces
   * Création
@@ -35,10 +34,6 @@ L'application est disponible en français et en anglais.
 
 ## Objectifs secondaires
 
-* Gestion utilisateurs avancé
-  * MFA, Passkeys
-  * Gestion e-mail (activation compte, oubli du mdp, ...) 
-  * Affichage du profil public, vue sur les posts publiés
 
 * Gestion des espaces avancé
   * Rôles utilisateurs
