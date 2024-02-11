@@ -20,12 +20,15 @@ L'application est disponible en français et en anglais.
   * Création
   * Modification de la visibilité 
   * Administration (ajout admin, invitation, supprimer un membre, modification)
+  * Affichage des posts selon ordre chronologique
 
 * Gestion des posts
   * Création (titre, contenu texte)
   * Suppression (par l'auteur ou par un admin)
   * Réponse (texte)
   * [up/down]vote
+
+* Affichage des posts des espaces rejoints 
 
 * Application en anglais
 
@@ -35,10 +38,13 @@ L'application est disponible en français et en anglais.
 * Gestion utilisateurs 
   * MFA, Passkeys
   * Gestion e-mail (activation compte, oubli du mdp, ...) 
+  * Affichage du profil public, vue sur les posts publiés
 
 * Gestion des espaces
   * Rôles utilisateurs
   * Gestion des tags (pour filtrer les posts) 
+
+* Filtrage selon tags
 
 * Gestion des posts
   * Création (sondage, images)
