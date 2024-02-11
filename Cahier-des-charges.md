@@ -7,10 +7,24 @@ Sur chaque post, les autres utilisateurs peuvent upvote/downvote, répondre au s
 
 N'importe qui peut créer un espace. Il en devient automatiquement son unique administrateur. Il peut en ajouter d'autres par la suite. Il peut également décider de la visibilité de l'espace de discussion : public (visible et joignable par tout le monde), protégé (visible par tout le monde mais accès sur demande ou invitation) et privé (invisible, accès sur invitation). 
 
+L'application est disponible en français et en anglais. 
+
 ## Objectifs primaires
 
+* Gestion utilisateurs
+  * Inscription
+  * Connexion (username/password) 
+  * Modification profil (e-mail, username, password, profile pic, bio) 
 
+* Gestion des espaces
+  * Création
+  * Modification de la visibilité 
+  * Administration (ajout admin, invitation, supprimer un membre, modification)
 
-## Objectifs secondaires
+* Gestion des posts
+  * Création (titre, contenu texte)
+  * 
 
+## Objectifs secondaires
 
+TODO
