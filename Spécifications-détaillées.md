@@ -6,4 +6,4 @@ Pour se connecter, il fournit l'adresse e-mail ou le nom d'utilisateur, ainsi qu
 
 ### Avancé
 
-L'utilisateur a la possibilité d'ajouter un 2e facteur d'authentification. 
+L'utilisateur a la possibilité d'ajouter un 2e facteur d'authentification pour se connecter. De plus, il a la possibilité d'enregistrer une Passkey pour se connecter plus facilement.  
