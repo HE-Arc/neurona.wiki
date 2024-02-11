@@ -23,8 +23,27 @@ L'application est disponible en français et en anglais.
 
 * Gestion des posts
   * Création (titre, contenu texte)
-  * 
+  * Suppression (par l'auteur ou par un admin)
+  * Réponse (texte)
+  * [up/down]vote
+
+* Application en anglais
+
 
 ## Objectifs secondaires
 
-TODO
+* Gestion utilisateurs 
+  * MFA, Passkeys
+  * Gestion e-mail (activation compte, oubli du mdp, ...) 
+
+* Gestion des espaces
+  * Rôles utilisateurs
+  * Gestion des tags (pour filtrer les posts) 
+
+* Gestion des posts
+  * Création (sondage, images)
+  * Archivage 
+  * Réponse (image) 
+  * Ajout d'un tag 
+
+* Application en français
