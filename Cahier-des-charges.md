@@ -1,0 +1,16 @@
+## Description
+
+Neurona est un forum d'échange pour les utilisateurs de la HE-Arc. 
+
+L'application est organisée selon espaces de discussion. Sur chacun des espaces, il est possible d'y publier un post. Un post est constitué d'un titre, de contenu au format texte, d'une ou plusieurs images ou d'un sondage. 
+Sur chaque post, les autres utilisateurs peuvent upvote/downvote, répondre au sondage et répondre avec un commentaire. 
+
+N'importe qui peut créer un espace. Il en devient automatiquement son unique administrateur. Il peut en ajouter d'autres par la suite. Il peut également décider de la visibilité de l'espace de discussion : public (visible et joignable par tout le monde), protégé (visible par tout le monde mais accès sur demande ou invitation) et privé (invisible, accès sur invitation). 
+
+## Objectifs primaires
+
+
+
+## Objectifs secondaires
+
+
