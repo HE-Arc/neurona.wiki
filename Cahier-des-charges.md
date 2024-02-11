@@ -35,18 +35,18 @@ L'application est disponible en français et en anglais.
 
 ## Objectifs secondaires
 
-* Gestion utilisateurs 
+* Gestion utilisateurs avancé
   * MFA, Passkeys
   * Gestion e-mail (activation compte, oubli du mdp, ...) 
   * Affichage du profil public, vue sur les posts publiés
 
-* Gestion des espaces
+* Gestion des espaces avancé
   * Rôles utilisateurs
   * Gestion des tags (pour filtrer les posts) 
 
 * Filtrage selon tags
 
-* Gestion des posts
+* Gestion des posts avancé
   * Création (sondage, images)
   * Archivage 
   * Réponse (image) 
