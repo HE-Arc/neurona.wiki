@@ -12,30 +12,30 @@ One could think of an example like reddit, whereby spaces would be the equivalen
 ## Primary Objectives
 ### User Management
 
-Registration & Login: Secure authentication system using passkeys.
-Profile Customization: Users can edit their profiles, including email, username, and bio.
+- Registration & Login: Secure authentication system using passkeys.
+- Profile Customization: Users can edit their profiles, including email, username, and bio.
 
 ### Spaces Management
 
-Creation & Editing: Users can create spaces and define their visibility (public, protected, restricted, private).
-Administration: Space creators can add admins, invite users, remove users, and edit space descriptions.
-Content Display: Posts within spaces are displayed in chronological order for easy navigation.
+- Creation & Editing: Users can create spaces and define their visibility (public, protected, restricted, private).
+- Administration: Space creators can add admins, invite users, remove users, and edit space descriptions.
+- Content Display: Posts within spaces are displayed in chronological order for easy navigation.
 
 Posts Management
 
-Interactive Posting: Users can create, delete, and comment on posts. Posts support text content initially.
-Engagement Features: Upvote and downvote mechanisms for posts.
-Main Feed: Users see posts from spaces they've joined in their main feed.
+- Interactive Posting: Users can create, delete, and comment on posts. Posts support text content initially.
+- Engagement Features: Upvote and downvote mechanisms for posts.
+- Main Feed: Users see posts from spaces they've joined in their main feed.
 
 ## Secondary Objectives
 ### Advanced Spaces Management
 
-Roles: Implementation of user roles within spaces for refined administration.
-Tags: Management of post tags for efficient categorization.
+- Roles: Implementation of user roles within spaces for refined administration.
+- Tags: Management of post tags for efficient categorization.
 
 ### Enhanced User Experience
 
-Tag Filters: Users can filter their feed by tags for tailored content discovery.
-Rich Content: Support for images in posts and comments, enhancing the visual appeal and engagement.
-Archiving: Posts can be archived by admins or the author, preserving content without deletion.
-Multilingual Support: Full application localization in both English and French.
+- Tag Filters: Users can filter their feed by tags for tailored content discovery.
+- Rich Content: Support for images in posts and comments, enhancing the visual appeal and engagement.
+- Archiving: Posts can be archived by admins or the author, preserving content without deletion.
+- Multilingual Support: Full application localization in both English and French.
