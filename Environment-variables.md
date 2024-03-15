@@ -32,5 +32,34 @@ The value must represent the relying party ID.
 
 The origin must match the passkey authentication requests origin
 
+### Example file 
+
+```env
+PASSKEY_RP_ID=localhost
+PASSKEY_ORIGIN=localhost:3000
+```
+
 ## Frontend
+
+### File location 
+
+The file must be located in the same directory as the `package.json` file : 
+
+file : `neurona/frontend/.env`
+
+### Required variables
+
+#### API host
+
+**key** : `VITE_API_URL`
+
+**default value** : `http://localhost:8000/api`
+
+The value represents the API URL. 
+
+### File example 
+
+```env
+VITE_API_URL=http://localhost:8000/api
+```
 
