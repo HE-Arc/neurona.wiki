@@ -32,11 +32,31 @@ The value must represent the relying party ID.
 
 The origin must match the passkey authentication requests origin
 
+#### Allowed hosts 
+
+**key** : `ALLOWED_HOSTS`
+
+**default value** : `localhost,`
+
+The variable must match the API server possible addresses. Each host is separated with a comma. 
+If there is only one host, the value **must** end with a comma, like : `ALLOWED_HOST=localhost,`
+
+#### CORS allowed origins 
+
+**key** : `CORS_ALLOWED_ORIGINS`
+
+**default value** : `http://localhost:3000,http://127.0.0.1:3000`
+
+The variable must match the frontend server possible origins, including protocol and port. Each origin is separated with a comma. 
+If there is only one origin, the value **must** end with a comma, like : `CORS_ALLOWED_ORIGINS=http://localhost:3000,`
+
 ### Example file 
 
 ```env
 PASSKEY_RP_ID=localhost
 PASSKEY_ORIGIN=localhost:3000
+ALLOWED_HOSTS=localhost,
+CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
 ```
 
 ## Frontend
