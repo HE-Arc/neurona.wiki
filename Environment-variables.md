@@ -10,9 +10,7 @@ SOME_KEY=some_value
 
 ### File location
 
-The file must be on the same directory as the `settings.py` file : 
-
-file : `neurona/api/neurona/.env`
+The file must be on the same directory as the `settings.py` file, like `neurona/api/neurona/.env`
 
 ### Required variables
 
@@ -43,9 +41,7 @@ PASSKEY_ORIGIN=localhost:3000
 
 ### File location 
 
-The file must be located in the same directory as the `package.json` file : 
-
-file : `neurona/frontend/.env`
+The file must be located in the same directory as the `package.json` file, like `neurona/frontend/.env`
 
 ### Required variables
 
