@@ -16,11 +16,21 @@ file : `neurona/api/neurona/.env`
 
 ### Required variables
 
-#### Relaying party ID
+#### Passkey relaying party ID
 
 **key** : `PASSKEY_RP_ID`
+
 **default value** : `localhost` 
 
+The value must represent the relying party ID. 
 
+#### Passkey origin
+
+**key** : `PASSKEY_ORIGIN`
+
+**default value** : `localhost:3000`
+
+The origin must match the passkey authentication requests origin
 
 ## Frontend
+
