@@ -6,6 +6,8 @@ Some environment variables must be set before using the app. You can store them 
 SOME_KEY=some_value
 ```
 
+The environment variables files must **never** be tracked by git ! 
+
 ## Backend 
 
 ### File location
