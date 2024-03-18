@@ -50,6 +50,17 @@ If there is only one host, the value **must** end with a comma, like : `ALLOWED_
 The variable must match the frontend server possible origins, including protocol and port. Each origin is separated with a comma. 
 If there is only one origin, the value **must** end with a comma, like : `CORS_ALLOWED_ORIGINS=http://localhost:3000,`
 
+#### Database parameters (Optional) 
+
+If you don't want to use SQLite, you can specify the parameters to use to connect to another database, for example PostGreSQL. You'll need to specify the following variables (in parenthesis, you'll find the parameters to use with the given docker-compose file). 
+
+- `DATABASE_ENGINE` (`django.db.backends.postgresql`)
+- `DATABASE_HOST` (`neurona_db_service`)
+- `DATABASE_PORT` (`5432`) 
+- `DATABASE_NAME` (`neurona`)
+- `DATABASE_USER` (`neurona`) 
+- `DATABASE_PASSWORD` (`password`) 
+
 ### Example file 
 
 ```env
