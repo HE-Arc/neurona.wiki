@@ -20,7 +20,7 @@ The file must be on the same directory as the `settings.py` file, like `neurona/
 
 **key** : `PASSKEY_RP_ID`
 
-**default value** : `localhost` 
+**default value** : None
 
 The value must represent the relying party ID. 
 
@@ -28,7 +28,7 @@ The value must represent the relying party ID.
 
 **key** : `PASSKEY_ORIGIN`
 
-**default value** : `localhost:3000`
+**default value** : None
 
 The origin must match the passkey authentication requests origin
 
@@ -36,7 +36,7 @@ The origin must match the passkey authentication requests origin
 
 **key** : `ALLOWED_HOSTS`
 
-**default value** : `localhost,`
+**default value** : None
 
 The variable must match the API server possible addresses. Each host is separated with a comma. 
 If there is only one host, the value **must** end with a comma, like : `ALLOWED_HOST=localhost,`
@@ -45,10 +45,18 @@ If there is only one host, the value **must** end with a comma, like : `ALLOWED_
 
 **key** : `CORS_ALLOWED_ORIGINS`
 
-**default value** : `http://localhost:3000,http://127.0.0.1:3000`
+**default value** : None
 
 The variable must match the frontend server possible origins, including protocol and port. Each origin is separated with a comma. 
 If there is only one origin, the value **must** end with a comma, like : `CORS_ALLOWED_ORIGINS=http://localhost:3000,`
+
+#### Debug mode (Optional) 
+
+If you wan't to see debug logs when making requests to the API, set the debug mode to `True` : 
+
+**key** : `DEBUG` 
+
+**default value** : `False`
 
 #### Database parameters (Optional) 
 
@@ -68,6 +76,7 @@ PASSKEY_RP_ID=localhost
 PASSKEY_ORIGIN=localhost:3000
 ALLOWED_HOSTS=localhost,
 CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+DEBUG=True
 ```
 
 ## Frontend
