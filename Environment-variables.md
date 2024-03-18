@@ -52,7 +52,7 @@ If there is only one origin, the value **must** end with a comma, like : `CORS_A
 
 #### Debug mode (Optional) 
 
-If you wan't to see debug logs when making requests to the API, set the debug mode to `True` : 
+If you want to see debug logs when making requests to the API, set the debug mode to `True` : 
 
 **key** : `DEBUG` 
 
