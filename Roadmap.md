@@ -15,6 +15,7 @@
   * [ ] Deletion (by author or admin)
   * [ ] Commenting (text content)
   * [X] upvote and downvote
+  * [ ] save posts to user profile
 
 * [ ] Show posts of joined spaces in main feed 
 * [X] App in english 
