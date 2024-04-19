@@ -1,8 +1,8 @@
 ## Primary objectives
 
-* [ ] User management
+* [X] User management
   * [X] **Registration and login using passkeys**
-  * [ ] Profile editing (e-mail, username, bio) 
+  * [X] Profile editing (e-mail, username, bio) 
 
 * [ ] Spaces management
   * [ ] Creation
@@ -10,12 +10,12 @@
   * [ ] Administration (add admins, invite user, remove user, edit space description) 
   * [ ] Display posts in chronological order
 
-* [ ] Posts management
+* [X] Posts management
   * [X] Creation (title, text content)
-  * [ ] Deletion (by author or admin)
-  * [ ] Commenting (text content)
+  * [X] Deletion (by author or ~admin~)
+  * [X] Commenting (text content)
   * [X] upvote and downvote
-  * [ ] save posts to user profile
+  * [X] save posts to user profile
 
 * [ ] Show posts of joined spaces in main feed 
 * [X] App in english 
