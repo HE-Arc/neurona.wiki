@@ -8,7 +8,7 @@
   * [ ] Creation
   * [ ] Visibility editing
   * [ ] Administration (add admins, invite user, remove user, edit space description) 
-  * [ ] Display posts in chronological order
+  * [X] Display posts in chronological order
 
 * [X] Posts management
   * [X] Creation (title, text content)
