@@ -30,7 +30,7 @@
 
 * [ ] Advanced posts management 
   * [ ] Add image to post
-  * [ ] Archive a post (admin and author)
+  * [ ] ~Archive a post (admin and author)~
   * [ ] Comment with an image
   * [ ] Add a tag 
 
