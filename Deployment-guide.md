@@ -68,7 +68,7 @@ Open the PostgreSQL command line client, psql, and run:
 `GRANT ALL PRIVILEGES ON DATABASE neuronaApp TO admin;`
 
 #### Configure your Django project's settings:
-Open your Django project's settings file (settings.py) and configure the DATABASES setting:
+Open the Django project's settings file (settings.py) and configure the DATABASES setting:
 
 python
 
