@@ -67,7 +67,7 @@ Open the PostgreSQL command line client, psql, and run:
 
 `GRANT ALL PRIVILEGES ON DATABASE neuronaApp TO admin;`
 
-#### Configure your Django project's settings:
+#### Configure the Django project's settings:
 Open the Django project's settings file (settings.py) and configure the DATABASES setting:
 
 python
@@ -105,13 +105,13 @@ Navigate to the directory containing the Vue project (frontend folder) and insta
 
 #### Run the Django Development Server
 
-In the directory of your Django project, activate the virtual environment if it's not already activated and run:
+In the directory of the Django project, activate the virtual environment if it's not already activated and run:
 
 `python manage.py runserver`
 
 #### Run the Vue Development Server
 
-Open a new command line window, navigate to your Vue project directory, and run:
+Open a new command line window, navigate to the Vue project directory, and run:
 
 `npm run dev`
 
