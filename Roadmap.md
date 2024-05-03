@@ -4,10 +4,10 @@
   * [X] **Registration and login using passkeys**
   * [X] Profile editing (e-mail, username, bio) 
 
-* [ ] Spaces management
-  * [ ] Creation
-  * [ ] Visibility editing
-  * [ ] Administration (add admins, invite user, remove user, edit space description) 
+* [X] Spaces management
+  * [X] Creation
+  * [ ] ~~Visibility editing~~
+  * [X] Administration (add admins, invite user, remove user, edit space description) 
   * [X] Display posts in chronological order
 
 * [X] Posts management
